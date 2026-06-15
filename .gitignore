@@ -1,0 +1,7 @@
+node_modules/
+dist/
+build/
+.env
+*.local
+backend/node_modules/
+backend/uploads/
